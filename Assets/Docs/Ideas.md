@@ -3,6 +3,7 @@
 - More optional rooms
 	- Lottery room, maybe a choice between a guaranteed and random but potentially better reward
 	- A room from which something escaped and an alarm activated around it (what would it change?)
+	- Blueprint-style room, choose one out of three
 - More items
 	- Googles, show destroyable stuff
 	- Thermometer
@@ -28,6 +29,7 @@
 	- Guard locked
 	- Admin locked
 	- Custodian locked
+- Changelog in the game
 # Matrix
 |                 | **Time** | **Power**                    | **Access**                        | **HP**                                     | **Inventory**                  | **Information**                | **Environment**          |
 | --------------- | -------- | ---------------------------- | --------------------------------- | ------------------------------------------ | ------------------------------ | ------------------------------ | ------------------------ |
